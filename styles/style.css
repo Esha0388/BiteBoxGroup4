@@ -132,7 +132,7 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #fffaf4;
+    background-color: #f1f1e2;
     color: #333;
     line-height: 1.6;
 }
@@ -152,7 +152,7 @@ a {
 
 /* NavBar */
 .navbar-container {
-    background-color: #ffffff;
+    background-color: #212c0e;
     padding: 15px 6%;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     position: sticky;
@@ -192,7 +192,7 @@ a {
 }
 
 .nav-link {
-    color: black;
+    color: white;
     font-size: 15px;
     font-weight: 600;
     transition: 0.5s;
@@ -208,14 +208,17 @@ a {
 }
 
 .login-btn {
-    background-color: #e85d04;
-    color: white;
+    background-color: #f3f0be;
+    color: rgb(80, 35, 35);
     border: none;
     padding: 10px 25px;
     border-radius: 25px;
     font-size: 15px;
     font-weight: 600;
     transition: 0.3s;
+}
+#Bitebox{
+    color: #f3f0be;
 }
 
 .login-btn:hover {
@@ -228,6 +231,7 @@ a {
     background: #b4ac3a;
     /* background: linear-gradient(90deg, rgba(251, 242, 118) 10%, rgb(222, 116, 70) 63%, rgb(231, 212, 185) 100%); */
     background: linear-gradient(90deg, rgba(40, 20, 2, 0.65) 10%, rgba(40, 20, 6, 0.65)), url(../assets/images/banner1.jpg);
+    
 
     display: flex;
     flex-direction: column;
@@ -237,20 +241,25 @@ a {
     color: white;
     background-size: cover;
     background-position: center;
+    margin-top:20px;
 }
 
 #heading {
     font-size: 40px;
     font-weight: 800;
+    color: #f3f0be;
+    text-shadow: 2px 2px 4px #c94b00;
 }
 
 .para {
     font-size: 25px;
-    color: yellow;
+    color: rgb(255, 255, 207);
+    text-shadow: 2px 2px 4px #c94b00;
 }
 
 .para strong {
-    color: #c94b00
+    color: rgb(255, 255, 207);
+    text-shadow: 2px 2px 4px #c94b00;
 }
 
 /* common section style */
@@ -262,7 +271,7 @@ main>hr {
 .section-title {
     text-align: center;
     font-size: 32px;
-    color: #c94b00;
+    color: #212c0e;
     margin: 35px 0px;
     font-weight: 800;
     position: relative;
@@ -355,6 +364,7 @@ main>hr {
     border-radius: 8px;
     font-size: 15px;
     font-weight: 700;
+
 }
 
 .offer-section {
@@ -587,9 +597,12 @@ main>hr {
 .contact-section {
     min-width: 180px;
 }
-.contact-section h2{
+
+.contact-section h2 {
     padding: 8px 20px;
+    color: white;
 }
+
 .footer h3,
 .footer h2 {
     font-size: 18px;
@@ -610,9 +623,11 @@ main>hr {
     color: white;
     text-decoration: none;
 }
+
 .contact-info {
     margin-top: 0;
 }
+
 /* .contact-info p {
     color: white;
     font-size: 17px;
@@ -629,11 +644,12 @@ main>hr {
     border-top: 1px solid #666;
 }
 
-.footer-section >p {
+.footer-section>p {
     text-align: center;
     margin-bottom: 0;
     font-size: 14px;
 }
+
 .contact-info p {
     font-size: 16px;
     padding: 3px 20px;
@@ -787,18 +803,21 @@ main>hr {
     background: #ffcea8;
     background: linear-gradient(90deg, rgba(255, 206, 168, 1) 1%, rgba(255, 255, 235, 1) 57%, rgba(255, 239, 227, 1) 100%);
 }
+
 .menu-card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
-.menu-card h3{
+
+.menu-card h3 {
     padding: 10px 20px;
     text-align: center;
     color: #3b211b;
-      text-shadow: 1px 0.2px 5px #72403b;
+    text-shadow: 1px 0.2px 5px #72403b;
 }
-.menu-card p:first-of-type{
+
+.menu-card p:first-of-type {
     text-align: left;
     border: 0.4px solid rgb(226, 216, 216);
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
@@ -806,37 +825,44 @@ main>hr {
     margin: 15px;
     padding: 10px;
 }
-.menu-card p:last-of-type{
+
+.menu-card p:last-of-type {
     text-align: right;
     font-size: 17px;
 }
-.menu-card .price{
+
+.menu-card .price {
     color: green;
     margin-right: 10px;
 }
-.order-btn{
+
+.order-btn {
 
     background-color: rgb(219, 134, 21);
     color: rgb(241, 237, 231);
     padding: 10px;
 }
-.add-btn{
+
+.add-btn {
     background-color: #3b211b;
     background-color: rgb(219, 134, 21);
     color: rgb(241, 237, 231);
     padding: 10px;
 }
-.btn{
+
+.btn {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px 15px;
 }
-.btn button{
+
+.btn button {
     padding: 10px 15px;
-    border:none;
+    border: none;
     border-radius: 6px;
 }
+
 .order-btn {
     background-color: rgb(219, 134, 21);
     color: white;
@@ -847,53 +873,61 @@ main>hr {
     color: white;
 }
 
-.main-categories{
-    margin:40px 6%;
+.main-categories {
+    margin: 40px 6%;
     padding: 25px;
-    background:#fffaf7;
+    background: #fffaf7;
     border-radius: 30px;
     /* box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
     box-shadow: rgba(75, 35, 15, 0.5) 0px 4px 10px 0px;
     cursor: pointer;
 }
-.main-categories h2{
+
+.main-categories h2 {
     text-align: center;
     font-size: 25px;
     color: #3b211b;
 }
-.main-categories ul{
+
+.main-categories ul {
     display: flex;
     justify-content: start;
     text-align: left;
-    gap:30px;
+    gap: 30px;
     margin-top: 20px;
 }
-.main-categories li{
+
+.main-categories li {
     list-style: none;
     border: 1px solid rgb(228, 225, 225);
     padding: 15px;
     border-radius: 20px;
 }
-.main-categories:hover{
+
+.main-categories:hover {
     color: rgb(118, 60, 60);
 }
-.information{
+
+.information {
     display: flex;
     padding: 40px 6%;
-    gap:25%;
+    gap: 25%;
     cursor: pointer;
 }
+
 .order-info h2,
 .restaurant-info h2 {
     color: #3b211b;
     text-align: center;
 }
-.order-info ,
-.restaurant-info{
+
+.order-info,
+.restaurant-info {
     flex: 1;
     min-width: 0;
-    
+
 }
+
 .order-info ol {
     border: 1px solid rgb(237, 192, 187);
     list-style: none;
@@ -906,11 +940,13 @@ main>hr {
     background-color: #f6e3d9;
     color: rgb(65, 60, 60);
 }
-.order-info li:hover{
+
+.order-info li:hover {
     text-shadow: 1px 2px 5px yellow;
     font-size: 25px;
 }
-.restaurant-card{
+
+.restaurant-card {
     border: 1px solid rgb(237, 192, 187);
     list-style: none;
     padding: 20px;
@@ -920,15 +956,18 @@ main>hr {
     background-color: #f6e3d9;
     color: rgb(65, 60, 60);
 }
-.restaurant-info{
+
+.restaurant-info {
     width: 100%;
     min-height: 190px;
 }
+
 .restaurant-info p:hover,
 .restaurant-info span:hover {
     text-shadow: 1px 2px 5px yellow;
     font-size: 25px;
 }
+
 /* .contact-info h2 {
     color: white;
     font-size: 18px;
@@ -941,15 +980,16 @@ main>hr {
     font-size: 18px;
     padding: 8px 20px;
 } */
-.form-container{
+.form-container {
     display: flex;
     padding: 40px 6%;
     justify-content: space-between;
     align-items: center;
     gap: 40px;
 }
-.form{
-    width:45%;
+
+.form {
+    width: 45%;
     padding: 30px;
     border: 1px solid rgb(203, 200, 200);
     border-radius: 30px;
@@ -957,27 +997,30 @@ main>hr {
     background-color: #fefdeb;
 }
 
-.form h1{
+.form h1 {
     text-align: center;
 }
-.form label{
+
+.form label {
     display: block;
     margin-top: 8px;
     font-weight: bold;
 }
+
 .form input,
-.form textarea{
+.form textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 15px;
     font-size: 12px;
 }
-.form textarea{
+
+.form textarea {
     resize: vertical;
 }
 
-.form button{
+.form button {
     width: 100%;
     padding: 10px;
     background-color: rgb(95, 71, 41);
@@ -986,32 +1029,176 @@ main>hr {
     border: none;
     font-size: 16px;
 }
-.form button:hover{
+
+.form button:hover {
     background-color: rgb(133, 110, 83);
 }
-.map{
+
+.map {
     width: 55%;
 }
-.map iframe{
+
+.map iframe {
     width: 100%;
     height: 450px;
     border: 0;
     border-radius: 10px;
 }
-@media(max-width:768px)
+.Wholesection{
+    margin: 40px 6%;
+    padding: 20px;
+    background: #4f2419;
+    background: linear-gradient(90deg,rgba(79, 36, 25, 1) 0%, rgba(255, 255, 235, 1) 49%, rgba(97, 60, 54, 1) 100%);
+    border-radius: 30px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.about-section {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 40px 6%;
+    margin: 40px 6%; 
+    background: #f2ede9;
+    /* background: linear-gradient(90deg, rgb(171, 104, 87) 1%, rgba(255, 255, 235, 1) 57%, rgb(171, 104, 87) 100%); */
+    color: rgb(18, 18, 18);
+    border-radius: 20px;
+}
+.ourstory-section{
+    background-color: #663a2f;
+    color: rgb(18, 18, 18);
+    padding: 40px 6%;
+    margin: 40px 6%;
+    background: #f2ede9;
+    border-radius: 20px;
+    box-shadow: rgba(54, 51, 51, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+.chef-section{
+    background: #f2ede9;
+    color: rgb(18, 18, 18);
+    padding: 40px 6%;
+    margin: 40px 6%;
+     border-radius: 20px;
+    box-shadow: rgba(54, 51, 51, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+.emailcontact-section
 {
-    .form-container{
+    display: block;
+    background-color: wheat;
+    color: #3b2113;
+    padding: 15px 25px;
+    border-radius: 35px;
+    width: fit-content;
+    margin-left: auto;
+    margin-top: 10px;
+}
+.emailcontact-section p{
+    color: #663a2f;
+    margin-top: 5px 0;
+}
+.Wholesection h2 {
+    text-align: center;
+    justify-content: center;
+    color: #352222;
+}
+.container{
+    margin: 40px 6%;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border: 1px solid wheat;
+     background: linear-gradient(
+        90deg,
+        rgba(79, 36, 25, 1) 0%,
+        rgba(255, 255, 235, 1) 49%,
+        rgba(97, 60, 54, 1) 100%
+    );
+}
+.container h1,h2{
+    text-align: center;
+    color: #352222;
+}
+.our-services {
+    background: #f2ede9;
+    color: #121212;
+    padding: 30px 6%;
+    margin: 40px 6%;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 1.8;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    margin: 40px 6%;
+}
+.service-card {
+    flex: 1;
+    background: #f2ede9;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.order-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f2ede9;
+    padding: 25px;
+    margin: 40px 6%;
+    border-radius: 15px;
+}
+.order-section button{
+    background: #3d2318;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+.login-container{
+    width: 350px;
+    margin: 50px auto;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    padding: 35px;
+    margin: 200px 40%;
+    border-radius: 15px;
+    background-color: #edebc7
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+label{
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+input{
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+@media(max-width:768px) {
+    .form-container {
         flex-direction: column;
     }
+
     .form,
-    .map{
+    .map {
         width: 100%;
     }
 }
 
-@media(max-width:430px)
-{
-    .footer{
+@media(max-width:430px) {
+    .footer {
         flex-direction: column;
-    }    
+    }
+}
+@media(max-width:768px)
+{
+    .container{
+        flex-direction:column
+    }
+    .cards{
+        flex-direction:column
+    }
 }
