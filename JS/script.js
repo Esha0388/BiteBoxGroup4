@@ -16,19 +16,30 @@ if(exploreMenu === true) {
         "1. Pizza \n 2.Burger \n 3.Veg \n 4.Non-Veg"
     );
 
-    if(menu === 1) {
-
-        alert("Types of Pizza. \n1.Farmhouse - 300 \n 2.Paneer Pizza - 250")
-
-    }else if(menu == 2){
-
-    }else if(menu === 3) {
-
-    }else if(menu == 4) {
-
-    }else {
-        alert("Please choose right menu");
+    switch(menu){
+        case "1":
+            alert("1. Paneer Pizza - 450 \n2.Farmhouse Pizza - 550 \nMargerita Pizza - 220");
+            break;
+        case "2":
+            alert("1. Maxican Burger - 149 \n2.Aloo Tikki - 59");
+            break;
+        case "3":
+            alert("1. Paneer Masala -  450 \n2.Veg Biryani - 250 \nMomos - 120");
+            break;
+        case 4:
+            alert("1. Chiken Handi - 500 \n2.Mutton Fry - 450 \nFish Fry - 220");
+            break;
+        default:
+            alert("Please Choose a right menu...!");
     }
+
+    for(let i = 1; i<=3; i++){
+        let foodItem = prompt("Enter Food Item: ");
+        let quantity = prompt("Enter Quantity: ");
+        console.log(foodItem+" "+quantity);
+    }
+
+    
 
 }else {
     alert("No problem! You can explore the menu anytime.");
