@@ -1,23 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox-Login</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
-<body>
-    <main>
-        <div>
+
+<body class="login-page">
+    <main class="login-container">
+        <div class="form-group">
             <h1>Welcome Back</h1>
         </div>
 
         <div>
-        <form>
-       <input type="email" placeholder="Enter Your email">
-        <input type="password" placeholder="Enter Your password">
+            <form>
+                <div class="form-group">
+                    <label for="">Email</label>
+                    <input type="email" placeholder="Enter Your email">
+                </div>
 
-        </form>
+                <div class="form-group">
+                    <label for="">Password</label>
+                    <input type="password" placeholder="Enter Your password">
+                </div>
+
+
+            </form>
+            <button class="login-form-btn">Login</button>
         </div>
     </main>
 </body>
+
 </html>
