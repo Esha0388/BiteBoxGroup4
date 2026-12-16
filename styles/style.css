@@ -118,13 +118,8 @@ html {
 }
 
 body {
-<<<<<<< HEAD
-    font-family: Arial, sans-serif;
-    background-color: #fffaf4;
-=======
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f1f1e2;
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     color: #333;
     line-height: 1.6;
 }
@@ -181,13 +176,8 @@ a {
     color: #ccc;
 }
 
-<<<<<<< HEAD
-.links {
-    color: black;
-=======
 .nav-link {
     color: white;
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     font-size: 15px;
     font-weight: 600;
     transition: 0.3s;
@@ -223,21 +213,6 @@ a {
 /* Welcome Section  */
 .welcome-section {
     min-height: 400px;
-<<<<<<< HEAD
-    /* background: #2A7B9B; */
-    /* background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(250, 155, 22, 1) 53%, rgba(237, 221, 83, 1) 100%);
-     */
-    background: linear-gradient(rgba(40, 20, 5, 0.65), rgba(40, 20, 5, 0.65)), url(../assets/images/hero-banner.jpg);
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 50px 20px;
-    color: white;
-=======
     background: #b4ac3a;
     /* background: linear-gradient(90deg, rgba(251, 242, 118) 10%, rgb(222, 116, 70) 63%, rgb(231, 212, 185) 100%); */
     background: linear-gradient(90deg, rgba(40, 20, 2, 0.65) 10%, rgba(40, 20, 6, 0.65)), url(../assets/images/banner1.jpg);
@@ -245,14 +220,14 @@ a {
 
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    text-align: center;
     padding: 50px 20px;
     color: white;
     background-size: cover;
     background-position: center;
     margin-top:20px;
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
 }
 
 .heading {
@@ -263,14 +238,6 @@ a {
 }
 
 .para {
-<<<<<<< HEAD
-    font-size: 22px;
-    color: forestgreen;
-}
-
-.para strong {
-    color: #c94b00;
-=======
     font-size: 25px;
     color: rgb(255, 255, 207);
     text-shadow: 2px 2px 4px #c94b00;
@@ -279,7 +246,6 @@ a {
 .para strong {
     color: rgb(255, 255, 207);
     text-shadow: 2px 2px 4px #c94b00;
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
 }
 
 /* common section styling */
@@ -340,13 +306,8 @@ main>hr {
 }
 
 .card h2 {
-<<<<<<< HEAD
-    font-size: 22px;
-    color: #3b2113;
-=======
     font-size: 20px;
     color: #3b211b;
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     padding: 15px 18px 5px;
 }
 
@@ -369,26 +330,15 @@ main>hr {
 }
 
 .card p del {
-<<<<<<< HEAD
-    color: #999;
-=======
     color: rgb(101, 98, 98);
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
 }
 
 .card p strong {
     color: green;
-<<<<<<< HEAD
-    font-size: 19px;
-}
-
-.card-button {
-=======
     font-size: 16px;
 }
 
 .card-btn {
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     margin: 10px 18px 0;
     width: 36%;
     background-color: #c94b00;
@@ -402,11 +352,7 @@ main>hr {
 }
 
 .offer-section {
-<<<<<<< HEAD
-    background: linear-gradient(120deg, #e85d04, #ff9f1c);
-=======
     background: linear-gradient(120deg, #f2a477, #ff9f1c);
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     margin: 30px 6%;
     padding: 45px 7%;
     border-radius: 20px;
@@ -419,11 +365,7 @@ main>hr {
 }
 
 .offer-content {
-<<<<<<< HEAD
-   flex: 1;
-=======
     flex: 1
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
 }
 
 .offer-content h2 {
@@ -432,20 +374,11 @@ main>hr {
 }
 
 .offer-content p {
-<<<<<<< HEAD
-    font-size: 17px;
-    margin-bottom: 10px;
-}
-
-.offer-content p strong {
-    color: black;
-=======
     font-size: 20px;
 }
 
 .offer-content p strong {
     color: rgb(49, 78, 49);
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
     font-weight: 800;
 }
 
@@ -459,14 +392,6 @@ main>hr {
     text-align: center;
 }
 
-<<<<<<< HEAD
-/*
-    grid-template-columns: 200px 400px 200px;
-    grid-template-rows: 100px 300px;
- */
-
-=======
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40
 .offer-image {
     width: 100%;
     max-width: 300px;
@@ -801,9 +726,6 @@ main>hr {
     .section-title{
         font-size: 27px;
     }
-<<<<<<< HEAD
-}
-=======
 
     .footer-section{
         display: flex;
@@ -1615,4 +1537,3 @@ body.login-page {
         flex-direction:column
     }
 }
->>>>>>> bad85ddcf8d31a7b379d98b2643a07716a217f40

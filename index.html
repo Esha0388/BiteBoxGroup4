@@ -6,39 +6,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
     <link rel="stylesheet" href="./styles/style.css" />
+
+    <style>
+        /* div{
+            background-color: yellow;
+        } */
+    </style>
 </head>
 
 <body>
     <!-- Restaurant Name -->
     <nav class="navbar-container">
         <div class="navbar">
-            <h1 class="logo"><img src="./assets/images/logo.jpg" height="40" width="40"><span>BiteBox</span></h1>
-            <div class="nav-links">
-                <a class="links" href="index.html">Home</a>
-                |
-                <a class="links" href="Menu.html">Menu</a>
-                |
-                <a class="links" href="About.html">About</a>
-                |
-                <a class="links" href="Services.html"> Services</a>
-                |
-                <a class="links" href="Contact.html">Contact</a>
-                <a href="./Login.html" class="login-link"><button class="login-btn">Login</button></a>
-            </div>
+            <h1 class="logo"><img src="./assets/images/logo.jpg" height="40" width="40"><span id="Bitebox">BiteBox</span></h1>
+           <div class="nav-links">
+            <a class="nav-link" href="index.html">Home</a>
+        
+            <a class="nav-link" href="Menu.html">Menu</a>
+        
+            <a class="nav-link" href="About.html">About</a>
+        
+            <a class="nav-link" href="Services.html"> Services</a>
+        
+            <a class="nav-link"href="Contact.html" class="login-btn">Contact</a>
+
+
+            <a href="./Login.html" class="login-link"><button class="login-btn">Login</button></a>
+           </div>
+
+
         </div>
     </nav>
 
+
     <main>
-        <section class="welcome-section">
+        <section class="Welcome-section">
             <!-- Welcome Section -->
-            <h2 class="heading">Welcome to BiteBox</h2>
+
+            <h2 id="heading">Welcome to BiteBox</h2>
             <p class="para">
                 <strong>Fresh Food</strong>
+<<<<<<< HEAD
                 •
+=======
+                &
+>>>>>>> 400600c23564e1a664f9175aae20b147312dd01b
                 <em>Fast Delivery</em>
             </p>
-
-
         </section>
 
         <!-- <div>
@@ -50,9 +64,8 @@
 
         <hr>
 
-        <section class="featured-section">
+        <section class="featurede-section">
             <h2 class="section-title">Today's Featured Dishes</h2>
-
             <div class="card">
                 <img src="./assets/images/pizzaindex.jpg" alt="Pizza" height="300" width="300">
                 <h2>Pizza</h2>
@@ -63,14 +76,10 @@
                     <li>Vegetarian/Vegan Patties</li>
                 </ul>
                 </p>
-                <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <p><span>⭐⭐⭐⭐⭐ (134)</span></p>
+                <p id="price">Rs.<del>499</del> / <strong>249</strong></p>
+                <button class="card-btn">Order Now</button>
             </div>
-
-
-
-
             <div class="card">
                 <img src="./assets/images/burgerindex.jpg" alt="Pizza" height="300" width="300">
                 <h2>Classic Burger</h2>
@@ -84,9 +93,8 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
             </div>
-
             <div class="card">
                 <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
                 <h2>Fries</h2>
@@ -100,12 +108,12 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
             </div>
 
 
             <div class="card">
-                <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
+                <img src="./assets/images/pasta.png" alt="Pizza" height="300" width="300">
                 <h2>Fries</h2>
                 <p>
                 <ul>
@@ -117,12 +125,12 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
             </div>
 
 
             <div class="card">
-                <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
+                <img src="./assets/images/sandwich.png" alt="Pizza" height="300" width="300">
                 <h2>Fries</h2>
                 <p>
                 <ul>
@@ -134,24 +142,7 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
-            </div>
-
-
-            <div class="card">
-                <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
-                <p>
-                <ul>
-                    <li>Regular Fries</li>
-                    <li>Sauce / Mayo</li>
-                    <li>Vegetarian/Vegan Patties</li>
-
-                </ul>
-                </p>
-                <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
             </div>
 
 
@@ -168,7 +159,7 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
             </div>
 
 
@@ -185,7 +176,24 @@
                 </p>
                 <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
                 <p>Rs.<del>499</del> / <strong>249</strong></p>
-                <button class="card-button">Order Now</button>
+                <button class="card-btn">Order Now</button>
+            </div>
+
+
+            <div class="card">
+                <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
+                <h2>Fries</h2>
+                <p>
+                <ul>
+                    <li>Regular Fries</li>
+                    <li>Sauce / Mayo</li>
+                    <li>Vegetarian/Vegan Patties</li>
+
+                </ul>
+                </p>
+                <p><span>⭐⭐⭐⭐⭐</span> (134)</p>
+                <p>Rs.<del>499</del> / <strong>249</strong></p>
+                <button class="card-btn">Order Now</button>
             </div>
 
 
@@ -199,7 +207,7 @@
             <!-- offer content -->
             <div class="offer-content">
                 <h2>Todays special Offer</h2>
-                <p>Get <Strong>20% off</Strong> on all orders above <strong>499</strong></p>
+                <p>Get <Strong>20% off</Strong> on all offers above <strong>499</strong></p>
                 <p>Use Code :<strong>BITE20</strong></p>
                 <a href="./Menu.html">Order Now</a>
             </div>
@@ -314,6 +322,13 @@
 
     <p>2026 BiteBox. All Rights Reserved</p>
   </footer>
+            </ul>
+        </div>
+        </div>
+        <hr>
+        
+        <p>2026 BiteBox.  All Rights Reserved</p>
+    </footer>
 
 
 
